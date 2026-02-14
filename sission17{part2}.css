@@ -1,0 +1,19 @@
+.meneu{
+       position:fixed;
+       left: -300px;
+       width: 250px;
+       height: 100%;
+       top: 0px;
+       background-color: beige;
+       transition: 0.3s;
+}
+a{
+    display: block;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    text-decoration-line: none;
+    color: black;
+}
+.open_meneu:focus + .meneu{
+    left: 0;
+}
